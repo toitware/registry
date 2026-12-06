@@ -1,0 +1,11 @@
+name: regexp
+description: Regular expression engine for Toit (ECMAScript 5, Vim, and Ed modes).
+license: BSD-3-Clause
+url: github.com/close2/toit-dartino-regexp
+version: 1.0.0
+environment:
+  sdk: ^2.0.0
+hash: 10704275657650c39bd32a07ac8bd0901fcdb23f
+dependencies:
+- url: github.com/toitlang/pkg-case
+  version: ^0.2.0
