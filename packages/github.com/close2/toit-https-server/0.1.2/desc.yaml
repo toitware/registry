@@ -1,0 +1,14 @@
+name: https-server
+description: Low-RAM HTTPS/1.1 server for ESP32 and host built on pure-Toit TLS 1.3
+  and pkg-http.
+license: MIT
+url: github.com/close2/toit-https-server
+version: 0.1.2
+environment:
+  sdk: ^2.0.0
+hash: af036bcc35c24b4930759be9ed44a23a0701f2b4
+dependencies:
+- url: github.com/close2/toit-tls13
+  version: ^0.2.0
+- url: github.com/toitlang/pkg-http
+  version: ^2.16.0
