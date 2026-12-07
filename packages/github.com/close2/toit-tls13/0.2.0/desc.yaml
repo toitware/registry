@@ -1,0 +1,9 @@
+name: tls13
+description: Low-RAM pure-Toit TLS 1.3 transport (secp384r1 + AES-256-GCM-SHA384)
+  for ESP32 and host.
+license: MIT
+url: github.com/close2/toit-tls13
+version: 0.2.0
+environment:
+  sdk: ^2.0.0
+hash: 6e5197dc574c41f765c48f090987e99ed154787e
