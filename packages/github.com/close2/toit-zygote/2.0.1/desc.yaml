@@ -1,0 +1,13 @@
+name: zygote
+description: Zygote-style two-container setup that lets a Toit application gracefully
+  fall back to a captive-portal WiFi provisioning mode.
+url: github.com/close2/toit-zygote
+version: 2.0.1
+environment:
+  sdk: ^2.0.0-alpha.190
+hash: 2c4270f4eb5937236d747f7cd86de16629dc11e4
+dependencies:
+- url: github.com/toitlang/pkg-dns-simple-server
+  version: ^0.2.1
+- url: github.com/toitlang/pkg-http
+  version: ^2.16.0
