@@ -1,0 +1,9 @@
+name: cert-service
+description: Shared Toit inter-container IPC service contract and client for LAN HTTPS
+  certificates.
+license: MIT
+url: github.com/close2/toit-cert-service
+version: 0.1.1
+environment:
+  sdk: ^2.0.0
+hash: 54af695af4a53f838d8e7482192774deefa4c395
