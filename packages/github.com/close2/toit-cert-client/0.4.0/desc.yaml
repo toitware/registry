@@ -1,0 +1,15 @@
+name: cert-client
+description: HTTPS certificate retrieval and LAN DNS updater client for cert-provider-for-lan.
+license: MIT
+url: github.com/close2/toit-cert-client
+version: 0.4.0
+environment:
+  sdk: ^2.0.0
+hash: 1829b23508d33e971f2563a41d972222cf930a81
+dependencies:
+- url: github.com/close2/toit-cert-service
+  version: ^0.1.0
+- url: github.com/close2/toit-https-client
+  version: ^0.2.0
+- url: github.com/close2/toit-tls13
+  version: ^0.3.0
