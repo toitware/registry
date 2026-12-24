@@ -1,0 +1,8 @@
+name: protobuf
+description: Tools to use protobuf files in Toit.
+license: MIT
+url: github.com/toitware/toit-protobuf
+version: 1.5.0
+environment:
+  sdk: ^2.0.0-alpha.170
+hash: e0ffb4fe11d37645d6dc1bb7f356107b0a354a86
