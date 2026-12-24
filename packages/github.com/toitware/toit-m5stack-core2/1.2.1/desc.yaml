@@ -1,0 +1,17 @@
+name: m5stack_core2
+description: Useful functions for the M5Stack Core2.
+license: MIT
+url: github.com/toitware/toit-m5stack-core2
+version: 1.2.1
+environment:
+  sdk: ^2.0.0-alpha.196
+hash: 3cbcab03934920d16d23734158f99e4cf4b78815
+dependencies:
+- url: github.com/imliubo/ft63xx-toit
+  version: ^1.0.1
+- url: github.com/toitware/toit-axp192
+  version: ^1.0.1
+- url: github.com/toitware/toit-color-tft
+  version: ^1.3.1
+- url: github.com/toitware/toit-pixel-display
+  version: ^1.7.1
