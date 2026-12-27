@@ -1,0 +1,9 @@
+name: certificate-roots
+description: The root certificates needed to connect to HTTPS servers on the public
+  web.
+license: MPL-2.0
+url: github.com/toitware/toit-cert-roots
+version: 1.13.0
+environment:
+  sdk: ^2.0.0-alpha.150
+hash: c7606063e7ee5815ff2ea3aff9617705b78a8cfc
