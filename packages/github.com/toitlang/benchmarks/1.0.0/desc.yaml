@@ -1,0 +1,8 @@
+name: benchmarks
+description: Benchmarks for the Toit compiler and runtime.
+license: MIT
+url: github.com/toitlang/benchmarks
+version: 1.0.0
+environment:
+  sdk: ^2.0.0
+hash: 16291dd03bab80152cc0ea4fad51d5122a423fab
