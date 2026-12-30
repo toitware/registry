@@ -1,0 +1,8 @@
+name: mqtt
+description: An MQTT v3.1.1 Toit client, with support for QoS 0 and 1.
+license: MIT
+url: github.com/toitware/mqtt
+version: 2.14.0
+environment:
+  sdk: ^2.0.0-alpha.170
+hash: e9135760cca64f98a2c19c2b3fa2ebc5fc14ec22
