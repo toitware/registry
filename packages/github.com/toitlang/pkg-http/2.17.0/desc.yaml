@@ -1,0 +1,8 @@
+name: http
+description: An HTTP server and client.
+license: MIT
+url: github.com/toitlang/pkg-http
+version: 2.17.0
+environment:
+  sdk: ^2.0.0-alpha.190
+hash: 62d6e2aacf145ce70c59d9afb49478b8ac221352
