@@ -1,0 +1,8 @@
+name: mcp2518fd
+description: Driver for the MCP2518FD CAN FD controller.
+license: MIT
+url: github.com/toitware/mcp2518fd-driver
+version: 2.0.1
+environment:
+  sdk: ^2.0.0-alpha.196
+hash: 6fb4c51e5bd1565f496b33466af963d7ee468580
