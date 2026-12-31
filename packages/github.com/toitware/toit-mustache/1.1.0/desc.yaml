@@ -1,0 +1,6 @@
+name: mustache
+description: A parser and renderer for the Mustache template system.
+license: MIT
+url: github.com/toitware/toit-mustache
+version: 1.1.0
+hash: 864939e65d4c2bcf21bceeee2fbd466de527d60e
