@@ -1,0 +1,11 @@
+name: tar
+description: Toit package to manipulate tar files.
+license: MIT
+url: github.com/toitlang/pkg-tar
+version: 2.2.0
+environment:
+  sdk: ^v2.0.0-alpha.190
+hash: abb046f6215831dd4739f964cecc836b1764b120
+dependencies:
+- url: github.com/toitlang/pkg-host
+  version: ^1.17.0
