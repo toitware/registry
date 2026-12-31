@@ -1,0 +1,11 @@
+name: lockfile
+description: Filesystem-based locking.
+license: MIT
+url: github.com/toitware/toit-lockfile
+version: 1.0.1
+hash: 86380a194a756ff05365c7fe8869ba652b9fa661
+dependencies:
+- url: github.com/toitlang/pkg-fs
+  version: ^2.3.1
+- url: github.com/toitlang/pkg-host
+  version: ^1.17.0
