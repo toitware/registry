@@ -1,0 +1,9 @@
+name: statemachine
+description: State machines with a class for each state, and tasks, timers and resources
+  that end with their state.
+license: MIT
+url: github.com/close2/toit-statemachine
+version: 1.0.0
+environment:
+  sdk: ^2.0.0-alpha.191
+hash: befb222a11a2b31b2e0009166d241b726bb44ff4
