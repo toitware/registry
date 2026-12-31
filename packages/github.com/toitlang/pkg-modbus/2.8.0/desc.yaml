@@ -1,0 +1,11 @@
+name: modbus
+description: A Modbus Toit client.
+license: MIT
+url: github.com/toitlang/pkg-modbus
+version: 2.8.0
+environment:
+  sdk: ^2.0.0-alpha.196
+hash: f16d64daabeedd16812e5d97f1bb35011506df8c
+dependencies:
+- url: github.com/toitware/toit-rs485
+  version: ^1.4.0
