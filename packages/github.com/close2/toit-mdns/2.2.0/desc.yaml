@@ -1,0 +1,11 @@
+name: mdns
+description: mDNS publisher and client library.
+license: MIT
+url: github.com/close2/toit-mdns
+version: 2.2.0
+environment:
+  sdk: ^2.0.0-alpha.191
+hash: bef7ddcfbbd12952d57171aef1a7ead1df501db1
+dependencies:
+- url: github.com/close2/toit-statemachine
+  version: ^1.0.0
