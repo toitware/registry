@@ -1,0 +1,6 @@
+name: tr
+description: Library similar to the Unix tr utility.
+license: MIT
+url: github.com/toitlang/pkg-tr
+version: 1.0.1
+hash: 9ecd9c1d142fee51765f6326862c9b582baf4f39
